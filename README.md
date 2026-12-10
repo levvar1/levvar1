@@ -17,7 +17,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="50" height="50" style="margin: 5px;" />
 </p>
 
-dark&hide_border=true&area=true)
 
 <h2 align="center"My activity</h2>
 <h2 align="center">Git Stats</h2>
