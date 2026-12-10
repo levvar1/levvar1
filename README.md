@@ -17,12 +17,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="50" height="50" style="margin: 5px;" />
 </p>
 
-
-
-
-<h3 align="center">📅 Contribution Dates</h3>
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=levvar1&theme=react-dark&hide_border=true&area=true)
+dark&hide_border=true&area=true)
 
 <h2 align="center"My activity</h2>
 <h2 align="center">Git Stats</h2>
